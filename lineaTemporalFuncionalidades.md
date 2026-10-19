@@ -26,3 +26,5 @@ Se desarrollaran todas las funciones del backend y, a aproximadamente 6 semanas 
 * en BBDD, los generos se tendrán que gestionar en una relación 1 a M. Tendrémos una serie de generos ya registrados en la BBDD. En caso de que no sean suficientes, una posibilidad de contacto al equipo (nosotros) para añadir sugerencias o arreglar elementos del form.
 
 * los chats tendran que registrarse con un identificador único para poder comprobar que los usuarios puedan correctos puedan hablar sin terceros. Esta id será generada a partir de las ID's de los dos usuarios y se "Hashea". 
+
+* registrar entidad "busqueda" y llevar tracking de los "tags" de las publicaciones recientes. asi poder brindar elementos recomendados en base a historial reciente o intereses generales
