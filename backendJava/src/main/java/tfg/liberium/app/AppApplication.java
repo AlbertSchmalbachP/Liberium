@@ -30,7 +30,10 @@ public class AppApplication {
         }
     }
     
-    @Bean
+
+    // La anotacion @Bean hace que se ejecuten los metodos automaticamente al hacer el metodo
+    //  run de la app. @code{SpringApplication.run(AppApplication.class, args);}
+    @Bean 
     public CommandLineRunner inicializarGeneros() {
         return args -> {
             for (String genero : generos) {
