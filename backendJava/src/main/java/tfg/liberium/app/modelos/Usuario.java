@@ -17,18 +17,18 @@ public class Usuario {
     protected List<String> ofertasPublicadas_ids;
     protected List<String> publicacionesPublicadas_ids;
 
-    public Usuario(String contrasena, String descripcion, String email, String imgBanner_ruta, String imgPerfil_ruta, String nombreUsuario, List<String> ofertasPublicadas_ids, List<String> publicacionesPublicadas_ids) {
+    public Usuario(String contrasena, String descripcion, String email, String imgBanner_ruta, String imgPerfil_ruta, String nombreUsuario) {
         setNombreUsuario(nombreUsuario);
         setEmail(email);
         setContrasena(contrasena);
 
-        setGenerosVisitados(new ArrayList<>());
-        
         setDescripcion(descripcion);
         setImgPerfil_ruta(imgPerfil_ruta);
         setImgBanner_ruta(imgBanner_ruta);
-        setOfertasPublicadas_ids(ofertasPublicadas_ids);
-        setPublicacionesPublicadas_ids(publicacionesPublicadas_ids);
+        
+        setGenerosVisitados(new ArrayList<>());
+        setOfertasPublicadas_ids(new ArrayList<>());
+        setPublicacionesPublicadas_ids(new ArrayList<>());
     }
 
     public String getNombreUsuario() {return nombreUsuario;}

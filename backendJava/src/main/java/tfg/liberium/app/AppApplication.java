@@ -1,14 +1,32 @@
 package tfg.liberium.app;
 
+import java.util.List;
+
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Bean;
 
 import tfg.liberium.app.modelos.Genero;
+import tfg.liberium.app.modelos.Usuario;
 
 @SpringBootApplication
 public class AppApplication {
+
+    // Info del usuario de prueba.
+    protected static String nombreUsuario = "UsuarioPruba";
+    private static String email_Usuario = "EmailPrueba123@gmail.com";
+    private static String contrasena_Usuario = "contrasenia123";
+
+    protected static List<Genero> generosVisitados_Usuario;
+
+    protected static String descripcion = "Este es un perfil de prueba.";
+    protected static String imgPerfil_ruta_Usuario = "img/foto_perfil.img";
+    protected static String imgBanner_ruta_Usuario = "img/banner_perfil.img";
+
+    protected static List<String> ofertasPublicadas_ids_Usuario;
+    protected static List<String> publicacionesPublicadas_ids_Usuario;
+
 
     public static String[] generos = {
         "Narrativa", "Novela", "Cuento", "Poesía", "Lírica", "Drama", "Teatro", "Épica",
@@ -43,6 +61,16 @@ public class AppApplication {
                     System.err.println(e.getMessage());
                 }
             }
+        };
+    }
+
+    @Bean
+    public CommandLineRunner iniciarUsuarioPrueba() {
+        return args -> {
+            Usuario usuarioPrueba = new Usuario(contrasena_Usuario, descripcion, email_Usuario,
+                    imgBanner_ruta_Usuario, imgPerfil_ruta_Usuario, nombreUsuario);
+
+            System.out.println(usuarioPrueba.getNombreUsuario() + ": " + usuarioPrueba.getEmail());
         };
     }
 }
