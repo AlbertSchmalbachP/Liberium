@@ -25,68 +25,28 @@ public class Publicacion {
         setImgPerfil_ruta(imgPerfil_ruta);
     }
 
-    public String getId() {
-        return id;
-    }
+    public String getId() {return id;}
+    public void setId(String id) {this.id = id;}
 
-    public void setId(String id) {
-        this.id = id;
-    }
+    public String getTitulo() {return titulo;}
+    public void setTitulo(String titulo) {this.titulo = titulo;}
 
-    public String getTitulo() {
-        return titulo;
-    }
+    public String getDescripcion() {return descripcion;}
+    public void setDescripcion(String descripcion) {this.descripcion = descripcion;}
 
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
-    }
+    public Date getFecha() {return fecha;}
+    public void setFecha(Date fecha) {this.fecha = fecha;}
 
-    public String getDescripcion() {
-        return descripcion;
-    }
+    public Usuario getAutor() {return autor;}
+    public void setAutor(Usuario autor) {this.autor = autor;}
 
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
-    }
+    public String getPubOriginal_id() {return pubOriginal_id;}
+    public void setPubOriginal_id(String pubOriginal_id) {this.pubOriginal_id = (pubOriginal_id.isBlank() || pubOriginal_id.isEmpty()) ? null : pubOriginal_id;}
 
-    public Date getFecha() {
-        return fecha;
-    }
+    public String getHilo_id() {return hilo_id;}
+    public void setHilo_id(String hilo_id) {this.hilo_id = hilo_id;}
 
-    public void setFecha(Date fecha) {
-        this.fecha = fecha;
-    }
-
-    public Usuario getAutor() {
-        return autor;
-    }
-
-    public void setAutor(Usuario autor) {
-        this.autor = autor;
-    }
-
-    public String getPubOriginal_id() {
-        return pubOriginal_id;
-    }
-
-    public void setPubOriginal_id(String pubOriginal_id) {
-        this.pubOriginal_id = (pubOriginal_id.isBlank() || pubOriginal_id.isEmpty()) ? null : pubOriginal_id;
-    }
-
-    public String getHilo_id() {
-        return hilo_id;
-    }
-
-    public void setHilo_id(String hilo_id) {
-        this.hilo_id = hilo_id;
-    }
-
-    public String getImgPerfil_ruta() {
-        return imgPerfil_ruta;
-    }
-
-    public void setImgPerfil_ruta(String imgPerfil_ruta) {
-        this.imgPerfil_ruta = imgPerfil_ruta;
-    }
+    public String getImgPerfil_ruta() {return imgPerfil_ruta;}
+    public void setImgPerfil_ruta(String imgPerfil_ruta) {this.imgPerfil_ruta = imgPerfil_ruta;}
 
 }
